@@ -1,0 +1,14 @@
+{
+  "name": "py7quantum-demo-bot",
+  "version": "1.0.0",
+  "description": "Bot de demonstração em Node.js criado pela Py7Quantum",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  }
+}
